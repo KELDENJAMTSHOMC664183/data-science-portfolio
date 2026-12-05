@@ -9,7 +9,7 @@ This repository holds the source of my data science portfolio website, published
 | Project | Type | Repository |
 |---|---|---|
 | The Power-Hungry World: Global Electricity Consumption Across Sectors (1990-2022) | Team semester project | [UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03](https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03) |
-| Money and Happiness in America (1972-2024) | Assignment 01, individual | [cisc7204-assignment01-money-happiness](https://github.com/KELDENJAMTSHOMC664183/cisc7204-assignment01-money-happiness) |
+| Money and Happiness in America (1972-2024) | Assignment 01, pair work | [cisc7204-assignment01-money-happiness](https://github.com/KELDENJAMTSHOMC664183/cisc7204-assignment01-money-happiness) |
 | Does Marriage Buy Happiness? (1972-2024) | Assignment 02, pair work | [cisc7204-assignment02-marriage-happiness](https://github.com/KELDENJAMTSHOMC664183/cisc7204-assignment02-marriage-happiness) |
 
 ## Repository structure
