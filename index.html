@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kelden Jamtsho - Data Science Portfolio</title>
+  <meta name="description" content="Data science portfolio of Kelden Jamtsho: reproducible analyses of public survey and energy data with Python.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a class="brand" href="#top">Kelden Jamtsho</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <p class="eyebrow">Data Science Portfolio</p>
+      <h1>Kelden Jamtsho</h1>
+      <p class="lead">I turn public data into clear, reproducible evidence - from sourcing and licensing the data, through cleaning and statistical analysis, to charts that tell an honest story.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">View projects</a>
+        <a class="btn btn-ghost" href="https://github.com/KELDENJAMTSHOMC664183" target="_blank" rel="noopener">GitHub profile</a>
+      </div>
+      <ul class="stats">
+        <li><strong>3</strong><span>data projects</span></li>
+        <li><strong>35</strong><span>survey waves analysed (1972-2024)</span></li>
+        <li><strong>218</strong><span>countries and areas in the team dataset</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section">
+    <div class="container narrow">
+      <h2>About Me</h2>
+      <p>I am a postgraduate student at the University of Macau, taking CISC7204 Data Science and Data Visualization (2026/2027, Semester 1). My work focuses on the parts of data science that make results trustworthy: choosing sources that are fit for purpose, checking that they can be shared, documenting every cleaning decision, and stating clearly what a result does and does not show.</p>
+      <p>In the team semester project I was the project analyst and quality reviewer, leading data collection, preprocessing, supplementary national sources and validation.</p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="section alt">
+    <div class="container">
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-card">
+          <h3>Programming and tools</h3>
+          <ul class="chips">
+            <li>Python</li><li>pandas</li><li>NumPy</li><li>Jupyter</li><li>Git and GitHub</li><li>GitHub Pages</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Statistics and modelling</h3>
+          <ul class="chips">
+            <li>SciPy</li><li>statsmodels</li><li>scikit-learn</li><li>Chi-square tests</li><li>OLS regression</li><li>Odds ratios and CIs</li><li>Rank correlation</li><li>Hold-out validation</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Data visualization</h3>
+          <ul class="chips">
+            <li>Matplotlib</li><li>Seaborn</li><li>Plotly</li><li>Choropleth maps</li><li>HTML dashboards</li><li>Cairo's visual principles</li>
+          </ul>
+        </div>
+        <div class="skill-card">
+          <h3>Data engineering</h3>
+          <ul class="chips">
+            <li>API data ingestion</li><li>Survey data harmonisation</li><li>Unit conversion</li><li>Gap analysis</li><li>Source and licence registers</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="section">
+    <div class="container">
+      <h2>Projects</h2>
+      <p class="section-intro">Each project links to a public repository with the code, a README covering the data sources, methods and limitations, and instructions to reproduce the analysis.</p>
+
+      <!-- Semester project -->
+      <article class="project featured">
+        <div class="project-head">
+          <span class="tag">Team Semester Project</span>
+          <span class="status done">Completed - December 2026</span>
+        </div>
+        <h3>The Power-Hungry World: Comparing Global Electricity Consumption Across Sectors (1990-2022)</h3>
+        <div class="project-body">
+          <figure>
+            <img src="assets/img/semester-global-trend.png" alt="Line chart of global final electricity consumption from 1990 to 2022 in terawatt-hours, for all reporting countries and a fixed 179-country sample, both rising steadily">
+            <figcaption>Final electricity consumption (TWh): all reporting countries vs the fixed 179-country sample.</figcaption>
+          </figure>
+          <div class="project-text">
+            <h4>Research question</h4>
+            <p>How has final electricity consumption changed across countries and regions between 1990 and 2022, and which countries and end-use sectors (industry, transport, residential, services) account for the largest shares?</p>
+            <h4>Approach</h4>
+            <p>Built a country-year dataset of 6,932 records across 218 areas from the UN Statistics Division Energy Balance, after the IEA declined the planned public use. Filled documented sector gaps from official national sources (Germany, Pakistan, Indonesia), recording each source and licence in a register. Six-member team; my role was data collection, preprocessing, supplementary sources and validation.</p>
+            <h4>Key findings</h4>
+            <ul>
+              <li>Reported consumption rose from 8,275 TWh to 24,936 TWh (+201%). A fixed panel of 179 areas still grew by 185%, so the rise is not just better reporting coverage.</li>
+              <li>The ten largest consumers used 71.6% of the 2022 total, led by China, the United States and India.</li>
+              <li>Industry stayed the largest sector (44.9% to 43.8% of the four-sector sum), while services gained share.</li>
+            </ul>
+            <h4>Limitation</h4>
+            <p>The results are descriptive. Sector categories are not reported evenly across countries, and maps show absolute consumption, not per-capita use or causes.</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://github.com/UNCHIKIT/CISC7204-GroupG-SemesterProject-Team03" target="_blank" rel="noopener">Project repository</a>
+              <a class="btn btn-small btn-ghost" href="https://youtu.be/eSkrGBkOues" target="_blank" rel="noopener">My demo video</a>
+            </div>
+          </div>
+        </div>
+        <figure class="wide">
+          <img src="assets/img/semester-sector-structure.png" alt="Chart of the sector structure of final electricity consumption, comparing industry, transport, residential and services shares in 1990 and 2022">
+          <figcaption>Sector composition of final electricity consumption, 1990 vs 2022.</figcaption>
+        </figure>
+      </article>
+
+      <!-- Assignment 01 -->
+      <article class="project">
+        <div class="project-head">
+          <span class="tag">Assignment 01 - Individual</span>
+          <span class="status done">Completed - October 2026</span>
+        </div>
+        <h3>Money and Happiness in America: Income, Well-Being and Economic Growth (1972-2024)</h3>
+        <div class="project-body">
+          <figure>
+            <img src="assets/img/a01-easterlin.png" alt="Dual-axis chart showing US real GDP per capita rising from 1972 to 2024 while the share of Americans reporting they are very happy declines">
+            <figcaption>US GDP per capita rose 2.49 times while the share "very happy" fell.</figcaption>
+          </figure>
+          <div class="project-text">
+            <h4>Research question</h4>
+            <p>In the United States, how is family income associated with self-reported happiness, and how has this relationship and the national level of happiness changed between 1972 and 2024 as the country became richer?</p>
+            <h4>Approach</h4>
+            <p>Combined 35 waves of the General Social Survey (64,848 respondents) with World Bank GDP per capita. Converted income into within-year quintiles, then used chi-square tests, odds ratios, OLS regression with demographic controls, and rank correlation over time.</p>
+            <h4>Key findings</h4>
+            <ul>
+              <li>Within each year, income is clearly linked to happiness: 39.7% of the richest quintile are "very happy" vs 20.7% of the poorest (odds ratio 2.52).</li>
+              <li>Over time the picture reverses: real GDP per capita grew 2.49 times, but the share "very happy" fell from 30.3% to 19.8% (the Easterlin paradox).</li>
+            </ul>
+            <h4>Limitation</h4>
+            <p>The GSS moved from face-to-face to web and mixed-mode interviews in 2020-2024, alongside COVID-19, which may exaggerate the most recent decline.</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://github.com/KELDENJAMTSHOMC664183/cisc7204-assignment01-money-happiness" target="_blank" rel="noopener">Project repository</a>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Assignment 02 -->
+      <article class="project">
+        <div class="project-head">
+          <span class="tag">Assignment 02 - Pair Work</span>
+          <span class="status done">Completed - October 2026</span>
+        </div>
+        <h3>Does Marriage Buy Happiness? Marital Status and Well-Being in the US (1972-2024)</h3>
+        <div class="project-body">
+          <figure>
+            <img src="assets/img/a02-marital-gradient.png" alt="Bar chart of the percentage of respondents who are very happy by marital status, with 95 percent confidence intervals: married 38.8, widowed 22.7, divorced 18.6, separated 15.5, never married 19.6">
+            <figcaption>Share "very happy" by marital status, GSS 1972-2024 pooled, with 95% CIs.</figcaption>
+          </figure>
+          <div class="project-text">
+            <h4>Research question</h4>
+            <p>Do married adults report higher happiness than widowed, divorced, separated and never-married adults, and how has that national picture changed between 1972 and 2024?</p>
+            <h4>Approach</h4>
+            <p>A revised ideation of Assignment 01 with marital status in place of income, using 72,087 GSS respondents. Modelled marital status with dummy variables (married as reference), checked stability by decade, against a binary cut, and with an 80/20 hold-out. Pair project with UN CHI KIT.</p>
+            <h4>Key findings</h4>
+            <ul>
+              <li>38.8% of married respondents are "very happy" vs 15.5% to 22.7% of other groups (odds ratio 2.60).</li>
+              <li>The gap remains after controlling for age, sex and income, and is significant in all six decades.</li>
+              <li>Nationally, the share married fell from 72.0% to 41.8%, and the two series move together (Spearman 0.69).</li>
+            </ul>
+            <h4>Limitation</h4>
+            <p>This is an association, not a cause: happier people may be more likely to marry and stay married, and the model explains only about 7% of the variation in happiness.</p>
+            <div class="links">
+              <a class="btn btn-small" href="https://github.com/KELDENJAMTSHOMC664183/cisc7204-assignment02-marriage-happiness" target="_blank" rel="noopener">Project repository</a>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section alt">
+    <div class="container narrow center">
+      <h2>Contact</h2>
+      <p>I am happy to discuss these projects or the methods behind them.</p>
+      <div class="hero-actions center">
+        <a class="btn btn-primary" href="mailto:mc66418@um.edu.mo">Email me</a>
+        <a class="btn btn-ghost" href="https://github.com/KELDENJAMTSHOMC664183" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>&copy; 2026 Kelden Jamtsho. Built with HTML and CSS, hosted on GitHub Pages. Figures are from my own analyses; data sources are credited in each project repository.</p>
+  </div>
+</footer>
+
+</body>
+</html>
